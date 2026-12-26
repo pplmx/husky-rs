@@ -73,7 +73,7 @@ jobs:
             -   uses: Swatinem/rust-cache@v2
 
             -   name: Install prek
-                uses: j178/prek-action@v3.1.2
+                uses: j178/prek-action@v3.1.3
                 with:
                     install-only: true
 
